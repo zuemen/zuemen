@@ -47,14 +47,14 @@ $ echo $PRINCIPLE
 
 <br/>
 
-<a href="https://github.com/zuemen/ChainTrust"><img src="./assets/manim/chaintrust.gif" alt="ChainTrust 動畫：一次 KYC 發成 SD-JWT 憑證，Bank B 與 Securities C 只拿到 kycLevel；AI 防詐風險分數 0–100 分三段，block 時拒絕轉帳（PoC，中華電信整合為 mock）" width="100%"/></a>
-<b><a href="https://github.com/zuemen/ChainTrust">ChainTrust</a></b> · 🔷 Chunghwa Telecom Smart Innovation 2026 — Finalist · <a href="https://github.com/zuemen/zuemen/blob/main/assets/manim/chaintrust.mp4">▶ 1080p</a><br/>
+<a href="https://zuemen.net/projects"><img src="./assets/manim/chaintrust.gif" alt="ChainTrust 動畫：一次 KYC 發成 SD-JWT 憑證，Bank B 與 Securities C 只拿到 kycLevel；AI 防詐風險分數 0–100 分三段，block 時拒絕轉帳（PoC，中華電信整合為 mock）" width="100%"/></a>
+<b><a href="https://zuemen.net/projects">ChainTrust</a></b> · 🔷 Chunghwa Telecom Smart Innovation 2026 — Finalist · <a href="https://github.com/zuemen/zuemen/blob/main/assets/manim/chaintrust.mp4">▶ 1080p</a><br/>
 <sub>一次 KYC、跨機構重用（SD-JWT 最小揭露：只揭露 kycLevel，姓名、生日不外流）；AI 防詐以 0–100 風險分數分三段，即時攔截高風險轉帳。（概念驗證；中華電信整合點為 mock，防詐模型以合成資料訓練）</sub>
 
 <br/>
 
-<a href="https://github.com/zuemen/pepelab_onchain_cfd"><img src="./assets/manim/pepefi.gif" alt="PepeFi 動畫：沒有通行證開 sGOLD 被合約 revert；休市的 sAAPL 只能減倉；agent 在 session 上限內交易、超過上限被拒；以 x402 付 0.01 USDC 買訊號（測試網、團隊自簽憑證）" width="100%"/></a>
-<b><a href="https://github.com/zuemen/pepelab_onchain_cfd">PepeFi On-Chain CFD</a></b> · 🟡 NCCU Capstone 2026 — Base Sepolia Testnet · <a href="https://github.com/zuemen/zuemen/blob/main/assets/manim/pepefi.mp4">▶ 1080p</a><br/>
+<a href="https://zuemen.net/projects#pepefi-onchain-cfd"><img src="./assets/manim/pepefi.gif" alt="PepeFi 動畫：沒有通行證開 sGOLD 被合約 revert；休市的 sAAPL 只能減倉；agent 在 session 上限內交易、超過上限被拒；以 x402 付 0.01 USDC 買訊號（測試網、團隊自簽憑證）" width="100%"/></a>
+<b><a href="https://zuemen.net/projects#pepefi-onchain-cfd">PepeFi On-Chain CFD</a></b> · 🟡 NCCU Capstone 2026 — Base Sepolia Testnet · <a href="https://github.com/zuemen/zuemen/blob/main/assets/manim/pepefi.mp4">▶ 1080p</a><br/>
 <sub>參考美股、黃金、加密的永續 CFD；RWA 部位需鏈上驗證的合格投資人憑證（團隊自簽），休市只能 reduce-only，agent session 有鏈上上限，訊號以 x402 付費。（Base Sepolia 測試網、合成曝險）</sub>
 
 <br/>
@@ -104,5 +104,5 @@ $ echo $PRINCIPLE
 
 ```text
 open to  ›  blockchain · digital identity · agent payments · research collaboration
-reach me ›  zuemen.net · 112306007@g.nccu.edu.tw
+reach me ›  zuemen.net
 ```
