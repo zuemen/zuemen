@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344" role="img" aria-label="whoami: Zuemen Chu 朱廷翊 - Blockchain Tech Dev at Cathay Financial Holdings, NCCU MIS '27. Focus: 1 Self-sovereign identity - W3C DID, VC, SD-JWT, Taiwan digital wallet. 2 On-chain finance and RWA - Solidity, Foundry, credential-gated markets. 3 Agent identity and payments - agent DIDs, on-chain mandates, x402 USDC. 4 Contract security - Slither, manual review, Foundry tests. Principle: verify the credential, not the person handing it to you.">
+<title>whoami — Zuemen Chu 朱廷翊</title>
+<defs>
+<style>
+.m{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.cjk{font-family:"JetBrains Mono",ui-monospace,"Microsoft JhengHei","PingFang TC","Noto Sans CJK TC","Noto Sans TC",sans-serif}
+</style>
+</defs>
+<rect width="900" height="344" rx="6" fill="#0a0a0b" stroke="#222228"/>
+<path d="M6 0H894A6 6 0 0 1 900 6V34H0V6A6 6 0 0 1 6 0z" fill="#111114"/>
+<circle cx="20" cy="17" r="5" fill="#f0907a"/><circle cx="38" cy="17" r="5" fill="#e3c07a"/><circle cx="56" cy="17" r="5" fill="#8cc9a1"/>
+<text x="80" y="22" class="m" font-size="13" fill="#8a8a93">whoami</text>
+
+<text x="36" y="74" class="m" font-size="14" fill="#8cc9a1">$</text>
+<text x="56" y="74" class="m" font-size="14" fill="#a6a59f">whoami</text>
+<text x="56" y="100" class="cjk" font-size="15" fill="#ecebe6">Zuemen Chu<tspan dx="10" fill="#a6a59f">朱廷翊</tspan></text>
+<text x="56" y="124" class="m" font-size="14" fill="#a6a59f">Blockchain Tech Dev @ Cathay Financial Holdings<tspan dx="14" fill="#8a8a93">|</tspan><tspan dx="14">NCCU MIS '27</tspan></text>
+
+<text x="36" y="166" class="m" font-size="14" fill="#8cc9a1">$</text>
+<text x="56" y="166" class="m" font-size="14" fill="#a6a59f">cat ~/.focus</text>
+
+<text x="56" y="192" class="m" font-size="14" fill="#9bb6d8">[1]</text>
+<text x="92" y="192" class="m" font-size="14" fill="#ecebe6">Self-sovereign identity</text>
+<text x="330" y="192" class="m" font-size="14" fill="#8a8a93">|</text>
+<text x="352" y="192" class="m" font-size="14" fill="#a6a59f">W3C DID &#183; VC &#183; SD-JWT &#183; Taiwan digital wallet</text>
+
+<text x="56" y="216" class="m" font-size="14" fill="#9bb6d8">[2]</text>
+<text x="92" y="216" class="m" font-size="14" fill="#ecebe6">On-chain finance &amp; RWA</text>
+<text x="330" y="216" class="m" font-size="14" fill="#8a8a93">|</text>
+<text x="352" y="216" class="m" font-size="14" fill="#a6a59f">Solidity &#183; Foundry &#183; credential-gated markets</text>
+
+<text x="56" y="240" class="m" font-size="14" fill="#9bb6d8">[3]</text>
+<text x="92" y="240" class="m" font-size="14" fill="#ecebe6">Agent identity &amp; payments</text>
+<text x="330" y="240" class="m" font-size="14" fill="#8a8a93">|</text>
+<text x="352" y="240" class="m" font-size="14" fill="#a6a59f">agent DIDs &#183; on-chain mandates &#183; x402 (USDC)</text>
+
+<text x="56" y="264" class="m" font-size="14" fill="#9bb6d8">[4]</text>
+<text x="92" y="264" class="m" font-size="14" fill="#ecebe6">Contract security</text>
+<text x="330" y="264" class="m" font-size="14" fill="#8a8a93">|</text>
+<text x="352" y="264" class="m" font-size="14" fill="#a6a59f">Slither &#183; manual review &#183; Foundry tests</text>
+
+<text x="36" y="302" class="m" font-size="14" fill="#8cc9a1">$</text>
+<text x="56" y="302" class="m" font-size="14" fill="#a6a59f">echo $PRINCIPLE</text>
+<text x="56" y="322" class="m" font-size="14" fill="#9bb6d8">"Verify the credential, not the person handing it to you."</text>
+</svg>
