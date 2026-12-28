@@ -11,14 +11,14 @@
 
 ### `❯ whoami`
 
-<img src="./assets/whoami.svg" alt="whoami — Zuemen Chu 朱廷翊, Blockchain Tech Dev @ Cathay Financial Holdings, NCCU MIS '27. Focus: self-sovereign identity (W3C DID, VC, SD-JWT, Taiwan digital wallet); on-chain finance &amp; RWA (Solidity, Foundry, credential-gated markets); agent identity &amp; payments (agent DIDs, on-chain mandates, x402 USDC); contract security (Slither, manual review, Foundry tests). &quot;Verify the credential, not the person handing it to you.&quot;" width="100%"/>
+<img src="./assets/whoami.svg" alt="whoami — Zuemen Chu 朱廷翊, Project Management Intern, Blockchain Technology @ Cathay Financial Holdings, NCCU MIS '27. Focus: self-sovereign identity (W3C DID, VC, SD-JWT, Taiwan digital wallet); on-chain finance &amp; RWA (Solidity, Foundry, credential-gated markets); agent identity &amp; payments (agent DIDs, on-chain mandates, x402 USDC); contract security (Slither, manual review, Foundry tests). &quot;Verify the credential, not the person handing it to you.&quot;" width="100%"/>
 
 <details>
 <summary>純文字版（可複製）</summary>
 
 ```text
 $ whoami
-Zuemen Chu 朱廷翊 — Blockchain Tech Dev @ Cathay Financial Holdings · NCCU MIS ’27
+Zuemen Chu 朱廷翊 — Project Management Intern, Blockchain Technology @ Cathay Financial Holdings · NCCU MIS ’27
 
 $ cat ~/.focus
 [1] Self-sovereign identity ..... W3C DID · VC · SD-JWT · Taiwan digital wallet
