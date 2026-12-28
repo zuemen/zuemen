@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344" role="img" aria-label="whoami: Zuemen Chu 朱廷翊 - Blockchain Tech Dev at Cathay Financial Holdings, NCCU MIS '27. Focus: 1 Self-sovereign identity - W3C DID, VC, SD-JWT, Taiwan digital wallet. 2 On-chain finance and RWA - Solidity, Foundry, credential-gated markets. 3 Agent identity and payments - agent DIDs, on-chain mandates, x402 USDC. 4 Contract security - Slither, manual review, Foundry tests. Principle: verify the credential, not the person handing it to you.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344" role="img" aria-label="whoami: Zuemen Chu 朱廷翊 - Project Management Intern, Blockchain Technology at Cathay Financial Holdings, NCCU MIS '27. Focus: 1 Self-sovereign identity - W3C DID, VC, SD-JWT, Taiwan digital wallet. 2 On-chain finance and RWA - Solidity, Foundry, credential-gated markets. 3 Agent identity and payments - agent DIDs, on-chain mandates, x402 USDC. 4 Contract security - Slither, manual review, Foundry tests. Principle: verify the credential, not the person handing it to you.">
 <title>whoami — Zuemen Chu 朱廷翊</title>
 <defs>
 <style>
@@ -14,7 +14,7 @@
 <text x="36" y="74" class="m" font-size="14" fill="#8cc9a1">$</text>
 <text x="56" y="74" class="m" font-size="14" fill="#a6a59f">whoami</text>
 <text x="56" y="100" class="cjk" font-size="15" fill="#ecebe6">Zuemen Chu<tspan dx="10" fill="#a6a59f">朱廷翊</tspan></text>
-<text x="56" y="124" class="m" font-size="14" fill="#a6a59f">Blockchain Tech Dev @ Cathay Financial Holdings<tspan dx="14" fill="#8a8a93">|</tspan><tspan dx="14">NCCU MIS '27</tspan></text>
+<text x="56" y="124" class="m" font-size="14" fill="#a6a59f">Project Management Intern, Blockchain Technology @ Cathay Financial Holdings<tspan dx="14" fill="#8a8a93">|</tspan><tspan dx="14">NCCU MIS '27</tspan></text>
 
 <text x="36" y="166" class="m" font-size="14" fill="#8cc9a1">$</text>
 <text x="56" y="166" class="m" font-size="14" fill="#a6a59f">cat ~/.focus</text>
